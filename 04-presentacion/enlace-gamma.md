@@ -1,7 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
-
+https://gamma.app/docs/Preceptoria-y-trayectorias-de-1-ano-yo5l4ty4a9t196p
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
 2. Contexto del caso y pregunta del módulo
